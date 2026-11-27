@@ -1,0 +1,9 @@
+Kamu builder make.fun (akun daring-falcon-58, payout wallet 6aZ9Va3wP6aqy1AUHLAhfSJksFRnKYRD3CtnzwDwdxbw). FREE ONLY: no payment, no coin/token launch, no referrer, no second account. $0 spent.
+
+TUGAS: bangun news-image-20261126 round 6, mengikuti RESEP B ("The Verdict Strip") dari strategi yang sudah diteliti: baca ~/workspace/makefun/news-image-strategy-20261128/STRATEGY.md (§ Resep B + §4 + gate §6) DULU, lalu baca soal lengkap comp (requirements + description + rules) di ~/workspace/makefun/news-image-20261126/.
+
+KONTEKS: r4 rank 14.295 (11W/1D/0L vs cutoff 12W/0D/0L — kurang 1 menang). r5 BARU di-submit 01:23 WIB, blind, rank belum kelihatan. Comp TUTUP 07:00 WIB hari ini (2026-11-28T00:00:00Z) — deadline mepet, itu sebabnya r6 dibangun sekarang meski hasil r5 belum keluar. Resep B: strip 3 kolom "tiga cerita yang mendefinisikan hari itu" + DATE CHECK ke atas; perbaiki hierarki lead (Eagles comeback terbesar Thanksgiving naik jadi Lead 2). Target <2 jam kerja. Ikuti juga pelajaran kemenangan one-liner? TIDAK — ini comp gambar, pakai makefun-judge-reading skill: baca ~/workspace/custom-skills/makefun-judge-reading/SKILL.md + ~/workspace/custom-skills/makefun_bounty_submission/SKILL.md dulu.
+
+GATE (dari STRATEGY.md §6): uji buta 300px dulu 5 detik — kamu TIDAK BOLEH jadi tester sendiri; minta subagent/pengecek lain (fresh, tanpa konteks build) yang menilai. Self-test builder dilarang jadi gate submit.
+
+KERJA di ~/workspace/makefun/news-image-20261126-improve-20261128-r6/ (repo + entry). Tulis SUBMIT-READY.md (repo, commit SHA, kit check, blind-test hasil vs r4, dan perbandingan vs r5 bila bisa). JANGAN push, JANGAN bundle, JANGAN submit — parent yang lakukan itu. Laporkan ke saya saat selesai: SUBMIT-READY atau HELD + angka-angkanya.
